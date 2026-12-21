@@ -155,7 +155,7 @@ def _init_state() -> None:
         "pa_result": None,
         "pa_error": None,
         "pa_api_key": os.getenv("OPENROUTER_API_KEY", ""),
-        "pa_model": os.getenv("OPENROUTER_MODEL", "deepseek/deepseek-r1:free"),
+        "pa_model": os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free"),
         "pa_paste_text": "",
     }
     for key, value in defaults.items():

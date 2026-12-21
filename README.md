@@ -49,7 +49,7 @@ prd_analyzer/
 
 ## How to use
 1. Paste a PRD or upload a PDF/DOCX/TXT/MD file (or click **"Load sample PRD"** to test with the intentionally flawed sample).
-2. Choose the model (default `openai/gpt-4o-mini`) and toggle analysis checks in the sidebar.
+2. Choose the model (default `nvidia/nemotron-3.5-lightning:free`) and toggle analysis checks in the sidebar.
 3. Click the gradient **Analyze PRD** button.
 4. Review the verdict banner, gauge, radar chart, category scores, and the five result tabs (Completeness, Consistency, Ambiguity, Value Alignment, All Findings).
 5. Filter findings by severity/category, then download the report as Markdown, JSON, or PDF.
